@@ -7,6 +7,11 @@
 ![screen](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/FirstPrint.png)
 
 * ## GitHub Desktop:
+![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/print%202.png)
 
+* ## Zen Hub Plugin:
+![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/zenhub.png)
+
+* ## Creatly Account:
 
 
