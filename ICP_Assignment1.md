@@ -1,4 +1,4 @@
-**** Student Class Id: 13****
+### Student Class Id: 13
 
 # Software Installed as below with screenshots:
 * ## Github: Version Control Web based tool to manage versions of software
@@ -15,8 +15,6 @@
 * ## Creatly Account:
 ![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/creatly.png)
 
-* 
-
 * ## Webstorm:
 ![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/Webstorm.png)
 
@@ -29,6 +27,9 @@
 * ## Ionic:
 ![]( https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ionic.png)
 
+* ## Node and NPM:
+![]( https://github.com/priyankag110/C5551_Student13_ICP/blob/master/npm.png)
 
 
+All the softwares are installed successfully. 
 
