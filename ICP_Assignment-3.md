@@ -24,6 +24,9 @@ Github link for Parteners work: https://github.com/Tejaswi789/C5551_Studen-id3_I
     listen to ingredient name via text to speech API.
 
 * ## User Interface:
+   User should be able to view Calories/Serving weight of ingredient:
+ ![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ICP-3/images/UI-1.PNG)
+
 
 
 * ## Approach:
@@ -42,19 +45,28 @@ Github link for Parteners work: https://github.com/Tejaswi789/C5551_Studen-id3_I
 * ### HTML Input Form:
 
   This form contains the recipe text field and search button to display Calories and Serving weight:
+![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ICP-3/images/HTML-User%20input%20code.PNG)
 
 * ### Angular - Nutritionix API:
 
   This function creates the API url for Nutritionix, then uses Angular's JS functionality to retrieve ingredient details 
   from API and stores them in scope variable and displays them in table format in HTML.
-
+![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ICP-3/images/Nutritionix.PNG)
 
 * ### Angular - Watson API:
 
   This JavaScript code builds the API url and creates a new Audio object, passing in the URL to load the audio and then 
   play it.
+![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ICP-3/images/Angular%20Watson.PNG)
+
+* ## Output:
+
+User can input values for ingredient name and able to view details and audio clip corresponding to it:
+
+![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ICP-3/images/UI-1.PNG)
+
+* ## Video Link for entire execution:
 
 
-  
  
   
