@@ -16,6 +16,9 @@ Github link for Parteners work: https://github.com/Tejaswi789/C5551_Studen-id3_I
 
 3. Use Watson Text to speech API using API to speak out the searched keyword.
 
+* ## Framework:
+Angular JS using Bootstrap Framework
+
 * ## Approach:
 
 1. Creation of Keys for Nutritionix and IBM watson:
