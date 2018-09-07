@@ -39,5 +39,9 @@ Github link for Parteners work: https://github.com/Tejaswi789/C5551_Studen-id3_I
 
 * ## Input Modules:
 
+* ### HTML Input Form:
+  This form contains the recipe text field and search button to display Calories and Serving weight:
+
+  
  
   
