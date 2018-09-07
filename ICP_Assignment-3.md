@@ -40,7 +40,20 @@ Github link for Parteners work: https://github.com/Tejaswi789/C5551_Studen-id3_I
 * ## Input Modules:
 
 * ### HTML Input Form:
+
   This form contains the recipe text field and search button to display Calories and Serving weight:
+
+* ### Angular - Nutritionix API:
+
+  This function creates the API url for Nutritionix, then uses Angular's JS functionality to retrieve ingredient details 
+  from API and stores them in scope variable and displays them in table format in HTML.
+
+
+* ### Angular - Watson API:
+
+  This JavaScript code builds the API url and creates a new Audio object, passing in the URL to load the audio and then 
+  play it.
+
 
   
  
