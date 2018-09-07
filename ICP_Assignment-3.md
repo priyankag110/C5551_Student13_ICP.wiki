@@ -67,6 +67,6 @@ User can input values for ingredient name and able to view details and audio cli
 
 * ## Video Link for entire execution:
 
-
+[Mashup Application](https://youtu.be/JrYxIvLmRgQ)
  
   
