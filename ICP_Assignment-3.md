@@ -63,6 +63,7 @@ Github link for Parteners work: https://github.com/Tejaswi789/C5551_Studen-id3_I
 
 User can input values for ingredient name and able to view details and audio clip corresponding to it:
 
+![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ICP-3/images/UI.PNG)
 ![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ICP-3/images/UI-1.PNG)
 
 * ## Video Link for entire execution:
