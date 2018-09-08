@@ -4,7 +4,7 @@
 #### Partner Name: Tejaswi Ayyadapu
 #### Class id: 3
 
-Github link for Parteners work: https://github.com/Tejaswi789/C5551_Studen-id3_ICP/wiki/ICP-2
+Github link for Parteners work: https://github.com/Tejaswi789/C5551_Studen-id3_ICP/wiki/ICP-3
 
 # Mashup Application:
 
