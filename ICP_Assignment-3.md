@@ -69,5 +69,11 @@ User can input values for ingredient name and able to view details and audio cli
 * ## Video Link for entire execution:
 
 [Mashup Application](https://youtu.be/JrYxIvLmRgQ)
+
+* ## References:
+
+**Nutritionix API:** https://api.nutritionix.com/v1_1/search/“Your search term”?results=0:1&fields=*&appId=”Your app ID”&appKey=”Your API key”
+
+**IBM Watson API:** https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=f61d1286-72ec-4d67-a0a2-16969a62acac&password=4AmGC8jSSy5G&text=”Your search term”
  
   
