@@ -88,10 +88,26 @@ onRequestPermissionsResult.
 
 * ## User Interface Screenshots:
 
-* ## Video link:
+  ### User Display on emulator:
 
+![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ICP-5/CameraMapsApplication/Images/UI.PNG)
+
+  
+  ### Location Display on emulator:
+
+![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ICP-5/CameraMapsApplication/Images/Location.PNG)
+
+The code is tested on physical device and screen captures are as follows:
+![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ICP-5/CameraMapsApplication/Images/UIDevice.jpg)
+
+ ![](https://github.com/priyankag110/C5551_Student13_ICP/blob/master/ICP-5/CameraMapsApplication/Images/LocationDevice.jpg)
+
+* ## Video link:
+   
+    [Video Link for execution](https://youtu.be/BYiu9Jb8BXw)
+   
 * ## References:
 
-[Google Maps API](https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial)
+     [Google Maps API](https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial)
 
-[Google Maps API Tutorial Code](https://github.com/googlemaps/android-samples/blob/master/tutorials/CurrentPlaceDetailsOnMap/app/src/main/java/com/example/currentplacedetailsonmap/MapsActivityCurrentPlace.java)
+     [Google Maps API Tutorial Code](https://github.com/googlemaps/androidsamples/blob/master/tutorials/CurrentPlaceDetailsOnMap/app/src/main/java/com/example/currentplacedetailsonmap/MapsActivityCurrentPlace.java)
